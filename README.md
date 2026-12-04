@@ -2,6 +2,10 @@
 
 收录 AI 工程笔记、可复用的 Codex Skills 和工作流实践。
 
+## 知识树
+
+- [AI 与具身智能产品知识树](knowledge-tree.md)：产品经理方法、数据与训练平台、VLA / Agent、机器人系统协同和仿真。
+
 ## Codex Skills
 
 | Skill | 用途 | 实践文章 |
