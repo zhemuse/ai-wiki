@@ -1,0 +1,9 @@
+# AI Wiki · AI 工程知识库
+
+收录 AI 工程笔记、可复用的 Codex Skills 和工作流实践。
+
+## Codex Skills
+
+| Skill | 用途 | 实践文章 |
+| --- | --- | --- |
+| [`bitbucket-pr`](skills/bitbucket-pr/SKILL.md) | 创建 Bitbucket PR、整理改动摘要，以及按 PR 标题和描述执行压缩合并。 | [把 Bitbucket PR 流程做成一个 Codex Skill](https://github.com/zhemuse/blog/blob/main/posts/bitbucket-pr-skill/README.md) |
