@@ -227,7 +227,7 @@
 
 **推荐资料：**
 
-- [ISO 10218-1:2025 机器人安全标准](https://www.iso.org/standard/73934.html)
+- [ISO 10218-1:2025 机器人安全标准](https://www.iso.org/standard/73933.html)
 - [NIST Robotics](https://www.nist.gov/programs-projects/robotics)
 - [AI Agent 的可靠性、护栏与编排](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/)
 
